@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+tasks/**/environment/app/kvparser
+tasks/**/environment/app/kvparser.exe
+tasks/**/environment/app/*.db*

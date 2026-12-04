@@ -1,0 +1,14 @@
+version = "1.0"
+
+[metadata]
+author_name = "Shalini S K"
+author_email = "skshalu19@gmail.com"
+difficulty = "medium"
+category = "systems-c"
+tags = ["c", "makefile", "bounds-checking", "memory-safety", "gcc"]
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 120.0
